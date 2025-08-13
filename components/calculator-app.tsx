@@ -8,24 +8,24 @@ const calculatorConfig = {
   // STEP 3: Students will change these settings differently, creating conflicts
   theme: "default", // "default" | "scientific" | "programmer" | "colorful"
   precision: 10, // Different students prefer different precision
-  showHistory: false, // STEP 3: Some students will want true
+  showHistory: true, // STEP 3: Some students will want true
   playSound: false, // STEP 3: Some students will want true
   buttonStyle: "rounded", // "rounded" | "square" | "circular"
 
   // STEP 5: Advanced preferences - uncomment and customize these
-  // displayMode: "standard", // "standard" | "scientific" | "engineering"
-  // memorySlots: 3, // How many memory slots (M1, M2, M3)
-  // autoSave: true, // Save calculations between sessions
-  // keyboardShortcuts: true, // Enable keyboard input
-  // animations: true, // Button press animations
+  displayMode: "standard", // "standard" | "scientific" | "engineering"
+  memorySlots: 3, // How many memory slots (M1, M2, M3)
+  autoSave: true, // Save calculations between sessions
+  keyboardShortcuts: true, // Enable keyboard input
+  animations: true, // Button press animations
 
   // STEP 3: Students will add their own custom functions here
   customFunctions: [
     // STEP 3: Uncomment these and add your own!
-    // { name: "square", symbol: "x²", operation: (x) => x * x },
-    // { name: "cube", symbol: "x³", operation: (x) => x * x * x },
-    // { name: "sqrt", symbol: "√", operation: (x) => Math.sqrt(x) },
-    // { name: "factorial", symbol: "n!", operation: (x) => x <= 1 ? 1 : x * factorial(x-1) },
+    { name: "square", symbol: "x²", operation: (x) => x * x },
+    { name: "cube", symbol: "x³", operation: (x) => x * x * x },
+    { name: "sqrt", symbol: "√", operation: (x) => Math.sqrt(x) },
+    { name: "factorial", symbol: "n!", operation: (x) => x <= 1 ? 1 : x * factorial(x-1) },
     // Students add different functions, creating merge conflicts
   ],
 
@@ -38,9 +38,9 @@ const calculatorConfig = {
     secondary: "#10b981", // Student B might prefer green
     accent: "#f59e0b", // Student C might prefer orange
     // STEP 3: Add your favorite colors here!
-    // danger: "#ef4444", // For clear/delete buttons
-    // success: "#22c55e", // For equals button
-    // This creates perfect color conflicts!
+    danger: "#ef4444", // For clear/delete buttons
+    success: "#22c55e", // For equals button
+   
   },
 
   // STEP 5: Advanced theming options - uncomment in Step 5
