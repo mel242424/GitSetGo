@@ -22,18 +22,18 @@ export const desktopConfig = {
     // favoriteApps: ["todo", "notes"], // Students will modify this array
   },
 
-  // wallpaper: {
-  //   type: "gradient", // 'solid' | 'gradient' | 'image'
-  //   primary: "#1e40af",
-  //   secondary: "#7c3aed",
-  //   // Students will customize these colors differently
-  //   customColors: [
-  //     "#ef4444", // red
-  //     "#f97316", // orange
-  //     "#eab308", // yellow
-  //     // Students add their favorite colors here
-  //   ],
-  // },
+  //  wallpaper: {
+  //    type: "gradient", // 'solid' | 'gradient' | 'image'
+  //    primary: "#1e40af",
+  //    secondary: "#7c3aed",
+  
+  //    customColors: [
+  //      "#ef4444", // red
+  //      "#f97316", // orange
+  //      "#eab308", // yellow
+ 
+  //    ],
+  //  },
 
   apps: [
     {
@@ -48,20 +48,20 @@ export const desktopConfig = {
       // description: "Interactive Git learning guide",
       // shortcuts: ["Ctrl+G", "F1"],
     },
-    // {
-    //   id: "todo",
-    //   name: "Todo",
-    //   icon: "✓",
-    //   color: "bg-green-500",
-    //   component: "TodoApp",
-    // },
-    // {
-    //   id: "notes",
-    //   name: "Notes",
-    //   icon: "📝",
-    //   color: "bg-yellow-500",
-    //   component: "NotesApp",
-    // },
+     {
+       id: "todo",
+       name: "Todo",
+       icon: "✓",
+       color: "bg-green-500",
+       component: "TodoApp",
+     },
+    {
+      id: "notes",
+      name: "Notes",
+      icon: "📝",
+      color: "bg-yellow-500",
+      component: "NotesApp",
+    },
     // {
     //   id: "gallery",
     //   name: "Gallery",
